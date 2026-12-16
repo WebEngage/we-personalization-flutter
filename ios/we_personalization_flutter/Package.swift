@@ -5,7 +5,7 @@ import PackageDescription
 let package = Package(
     name: "we_personalization_flutter",
     platforms: [
-        .iOS("13.0")
+        .iOS("15.0")
     ],
     products: [
         .library(name: "we-personalization-flutter", targets: ["we_personalization_flutter"])
